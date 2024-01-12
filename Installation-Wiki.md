@@ -10,7 +10,7 @@ https://docs.anaconda.com/free/anaconda/install/windows/
 
 Please follow the instructions on the Anaconda website for your operating system.
 
-Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupiter Notebooks.
+Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupiter Notebooks. We will mostly be using Python and Jupiter Notebook.
 
 ## 2. Make sure Python is installed on your system
 
@@ -18,7 +18,8 @@ Anaconda is a suite of Data Science tools: what we're interested in here is R/R 
 
 Macs generally come with R and Python installed.  To check, open a command line (aka Terminal) using the following method:
 
-Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal. 
+Click the Launchpad icon in the Dock. 
+Type > Terminal in the search field, then click Terminal. 
 
 A new window should open; this is called a terminal.
 
@@ -32,5 +33,10 @@ If you have Python installed, you should see something like:
 > [Clang 10.0.0 ] :: Anaconda, Inc. on darwin
 > Type "help", "copyright", "credits" or "license" for more information.
 
+To exit Python in the terminal, press Ctrl D
+
 ### Windows Installation help:
 TBD
+
+## 3. To begin programming, open Jupiter Notebook:
+Open the terminal (same process as above)
