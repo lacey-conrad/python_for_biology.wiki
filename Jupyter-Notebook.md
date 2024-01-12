@@ -1,5 +1,5 @@
 Anatomy of a Jupyter Notebook page:
-
+![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/f41995c0-9edf-4a18-a5a8-685400003b5e)
 1. The title of your program.
 2. From left to right: the save button; "+" is how you add more cells to your notebook; the scissors are how you delete cells.
 3. From left to right: the run button (this runs whichever cell of code you currently have selected); The stop button terminates the code currently running.
