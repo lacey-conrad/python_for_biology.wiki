@@ -45,5 +45,13 @@ You will see the following webpage appear:
 
 These are the directories on your computer.
 
-To create a new notebook, click on new:
+To create a new notebook, click on new, and from the drop-down that appears select Python 3:
 ![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/cb80c436-67de-4265-9e2a-b77959c2a4e2)
+
+You will see the following open:
+![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/b43722ef-eb9a-431e-9337-79a37a2ebfe2)
+
+This is your notebook.  We will be coding within this "page."
+
+
+
