@@ -1,4 +1,4 @@
-# Wiki
+
 
 ## 1. Install Anaconda
 
