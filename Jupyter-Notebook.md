@@ -6,3 +6,11 @@ Anatomy of a Jupyter Notebook page:
 4. A cell in your notebook.  This can be a single (functional) line of code OR as much code as you like to work on simultaneously.  I usually start my programs by writing many single lines of code and then concatenate them to previous cells once I have verified that they function correctly.
 5. The output of running the cell (#4).
 6. A new cell, ready for code.
+
+## Hello World!
+To run a very simple program:
+1. Select an empty cell in your jupyter notebook.
+2. Type: `print("hello world")`
+3. Click the run button.
+4. You should see the output directly below your active cell.
+5. You have just written your first program!
