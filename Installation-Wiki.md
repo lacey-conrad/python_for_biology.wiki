@@ -1,5 +1,3 @@
-
-
 ## 1. Install Anaconda
 
 ### MacOS:
@@ -8,7 +6,7 @@ https://docs.anaconda.com/free/anaconda/install/mac-os/
 ### Windows:
 https://docs.anaconda.com/free/anaconda/install/windows/
 
-Please follow the instructions on the Anaconda website for your operating system.
+Please follow the instructions EXACTLY on the Anaconda website for your operating system.
 
 Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupiter Notebooks. We will mostly be using Python and Jupiter Notebook.
 
@@ -19,7 +17,7 @@ Anaconda is a suite of Data Science tools: what we're interested in here is R/R 
 Macs generally come with R and Python installed.  To check, open a command line (aka Terminal) using the following method:
 
 Click the Launchpad icon in the Dock. 
-Type > Terminal in the search field, then click Terminal. 
+Type `Terminal` in the search field, then click Terminal. 
 
 A new window should open; this is called a terminal.
 
