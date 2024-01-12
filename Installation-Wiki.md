@@ -24,17 +24,18 @@ A new window should open; this is called a terminal.
 You should see something like:
 > (base) lacey@x86_64-apple-darwin13 ~ %
 
-next to the "%" type "python"
+next to the "%" type `python`
 
 If you have Python installed, you should see something like:
 > Python 3.9.7 (default, Sep 16 2021, 08:50:36) 
 > [Clang 10.0.0 ] :: Anaconda, Inc. on darwin
 > Type "help", "copyright", "credits" or "license" for more information.
 
-To exit Python in the terminal, press Ctrl D
+To exit Python in the terminal, press `Ctrl D`
 
 ### Windows Installation help:
 TBD
 
 ## 3. To begin programming, open Jupiter Notebook:
-Open the terminal (same process as above)
+Open the terminal (same process as above).
+Type `Jupiter Notebook`.
