@@ -39,6 +39,11 @@ TBD
 ## 3. To begin programming, open Jupyter Notebook:
 Open the terminal (same process as above).
 Type `Jupyter Notebook`.
+You will see the following webpage appear:
 
 ![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/3ba7206a-364c-42e4-825a-c73cc4e8a9cc)
 
+These are the directories on your computer.
+
+To create a new notebook, click on new:
+![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/cb80c436-67de-4265-9e2a-b77959c2a4e2)
