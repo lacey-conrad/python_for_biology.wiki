@@ -8,7 +8,7 @@ https://docs.anaconda.com/free/anaconda/install/windows/
 
 Please follow the instructions EXACTLY on the Anaconda website for your operating system.
 
-Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupiter Notebooks. We will mostly be using Python and Jupiter Notebook.
+Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupyter Notebooks. We will mostly be using Python and Jupiter Notebook.
 
 ## 2. Make sure Python is installed on your system
 
@@ -36,6 +36,9 @@ To exit Python in the terminal, press `Ctrl D`
 ### Windows Installation help:
 TBD
 
-## 3. To begin programming, open Jupiter Notebook:
+## 3. To begin programming, open Jupyter Notebook:
 Open the terminal (same process as above).
-Type `Jupiter Notebook`.
+Type `Jupyter Notebook`.
+
+![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/3ba7206a-364c-42e4-825a-c73cc4e8a9cc)
+
