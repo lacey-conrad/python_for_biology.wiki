@@ -1,4 +1,4 @@
-Anatomy of a Jupyter Notebook page:
+## Anatomy of a Jupyter Notebook page:
 ![image](https://github.com/lacey-conrad/python_for_biology/assets/14320251/1dde6536-13c2-412c-9b03-8c9e8c95362f)
 1. The title of your program.
 2. From left to right: the save button; "+" is how you add more cells to your notebook; the scissors are how you delete cells.
