@@ -1,6 +1,6 @@
 # Wiki
 
-### Install Anaconda
+### 1. Install Anaconda
 
 ## MacOS:
 https://docs.anaconda.com/free/anaconda/install/mac-os/
@@ -12,11 +12,16 @@ Please follow the instructions on the Anaconda website for your operating system
 
 Anaconda is a suite of Data Science tools: what we're interested in here is R/R Studio and Python/Jupiter Notebooks.
 
+### 2. Make sure Python is installed on your system
 
-Macs generally come with R and Python installed.  To check, open a command line (aka Terminal) using the following methods:
+## Mac Installation help:
 
-MacOS:
+Macs generally come with R and Python installed.  To check, open a command line (aka Terminal) using the following method:
+
 Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal. 
+
+A new window should open; this is called a terminal.
+
 You should see something like:
 > (base) lacey@x86_64-apple-darwin13 ~ %
 
@@ -27,5 +32,5 @@ If you have Python installed, you should see something like:
 > [Clang 10.0.0 ] :: Anaconda, Inc. on darwin
 > Type "help", "copyright", "credits" or "license" for more information.
 
-Windows:
+## Windows Installation help:
 TBD
